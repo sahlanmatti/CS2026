@@ -31,11 +31,11 @@
         <li><strong>The Cybermeter maturity report (p. 23):</strong> </li>
     </ul>
 -->
-    <h3>Traficom: Kybermittari spreadsheet</h3>
+    <h3>Traficom: Cybermeter / Kybermittari spreadsheet</h3>
     <ul>
-        <li>Kybermittari is a free Excel-based self-assessment tool created by Traficom (based on the C2M2 model). It works in Finnish, Swedish, and English, and has quite a few tabs (47 in total).</li>
-        <li>You start on the <code>Summary</code> tab, where you pick the language, fill in basic info about the organization, define the critical service you're evaluating, and write down a worst-case threat scenario.</li>
-        <li>The actual assessment is divided into 11 different cybersecurity domains (like CRITICAL, ASSET, THREAT, RISK, ACCESS, RESPONSE, etc.) with 383 practices in total.</li>
+        <li>Cybermeter / Kybermittari is a free Excel self-assessment tool created by Traficom. It works in Finnish, Swedish, and English, and it has a lot of tabs.</li>
+        <li>You start on the Summary tab, where you pick the language, fill in basic info about the organization, define the critical service you're evaluating, and write down a worst-case threat scenario.</li>
+        <li>The actual assessment is divided into 11 different cybersecurity domains (like CRITICAL, ASSET, THREAT, RISK, ACCESS, RESPONSE, etc.) with about 380 practices in total.</li>
         <li>Each practice is graded on a 1 to 4 scale depending on how well it's implemented (from "not implemented or unknown" up to "fully implemented"), and these determine the maturity level (MIL 0–3) for each domain. You can also write comments and mark things as improvement targets.</li>
         <li>Based on your answers, the spreadsheet automatically builds different visual reports (<code>R1</code>–<code>R8</code>), such as a management summary and a maturity report. It also maps the results to NIST CSF and NIS2 requirements, and lets you export your results to Traficom to get industry benchmark data back.</li>
     </ul>
@@ -43,9 +43,25 @@
 
 
     <h2>a) Make-belief analysis</h2>
-   <!--  <p></p>
-    <img src="screenshot.png" alt="Kybermittari screenshot">
--->
+    <p><strong>Setting:</strong> Small webshop company (Verstas Oy) reviewing the ASSET domain (subpoints 2d and 2e).<br>
+    <strong>People:</strong> Matti (IT admin), Sanna (Customer service / HR), Pekka (Warehouse manager)</p>
+
+    <p><strong>Matti:</strong> "Okay, let's look at ASSET 2d. It asks if we classify our data based on how badly an attacker could misuse it, like leaking customer info or stopping our operations. I'd say we are at level 3 here, mostly implemented."</p>
+
+    <p><strong>Sanna:</strong> "Wait, really? We did a list of customer data for GDPR a while back, so we know our customer database is sensitive. But did we ever check what happens if someone messes with our HR files or supplier contracts?"</p>
+
+    <p><strong>Pekka:</strong> "Same on the warehouse side. Our shipping lists are just sitting on a shared folder. If someone deletes or locks those, we can't send a single package out. Nobody ever classified those."</p>
+
+    <p><strong>Matti:</strong> "Fair point. We only really thought about customer data leaks, not operational stuff. Let's put 2d as 2 (Partially implemented)."</p>
+
+    <p><strong>Matti:</strong> "Next is 2e, which asks if our data register has basic security details like who owns the data, where it's stored, and how often it's backed up."</p>
+
+    <p><strong>Pekka:</strong> "I definitely don't know who officially owns the warehouse files, or when they were last backed up."</p>
+
+    <p><strong>Matti:</strong> "I have automatic backups running every night on the main server, and I know where the databases live, so it's not completely missing. But yeah, we haven't written down data owners or backup schedules into any register. Let's mark 2e as 2 (Partially implemented) as well, and I'll add a note to fix that later."</p>
+
+    <img src="cybermeter.jpg" alt="Cybermeter ASSET 2d and 2e.">
+    
     <h2>b) Sucks or succeeds</h2>
     <h3>Useless</h3>
     <ul>
